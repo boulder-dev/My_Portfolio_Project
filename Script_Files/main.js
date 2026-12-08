@@ -32,8 +32,6 @@ arrowBtn.addEventListener("click", function () {
 window.scrollTo(0, 0);
 });
 
-window.scrollTo(0,28)
-
 // classification of projects
 let all = document.querySelector(".classification-box .all");
 let website = document.querySelector(".classification-box .website");
