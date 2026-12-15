@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mohamed Osama | Portfolio</title>
     <link rel="canonical" href="https://moh9180812-cyber.github.io/My_Portfolio_Project/">
     <meta name="description" content="Mohamed Osama, frontend developer. One-page portfolio of HTML, CSS and JavaScript projects with live demos and source code.">
@@ -12,14 +12,72 @@
     <meta property="og:url" content="https://moh9180812-cyber.github.io/My_Portfolio_Project/">
     <meta property="og:image" content="https://moh9180812-cyber.github.io/My_Portfolio_Project/images/profile-image.png">
     <!-- CSS Files -->
-    <link rel="stylesheet" href="CSS_Files/Header_Style.css">
-    <link rel="stylesheet" href="CSS_Files/Hero_Style.css">
-    <link rel="stylesheet" href="CSS_Files/About_Style.css">
-    <link rel="stylesheet" href="CSS_Files/Skills_Style.css">
-    <link rel="stylesheet" href="CSS_Files/Projects_Style.css">
-    <link rel="stylesheet" href="CSS_Files/Contact_Style.css">
-    <link rel="stylesheet" href="CSS_Files/Footer_Style.css">
+    <link rel="stylesheet" href="CSS_Files/Header_Style.css" />
+    <link rel="stylesheet" href="CSS_Files/Hero_Style.css" />
+    <link rel="stylesheet" href="CSS_Files/About_Style.css" />
+    <link rel="stylesheet" href="CSS_Files/Skills_Style.css" />
+    <link rel="stylesheet" href="CSS_Files/Projects_Style.css" />
+    <link rel="stylesheet" href="CSS_Files/Contact_Style.css" />
+    <link rel="stylesheet" href="CSS_Files/Footer_Style.css" />
+    <link rel="stylesheet" href="CSS_Files/setting.css" />
     <!-- Font Awesome Links -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Start Setting Side Bar -->
+    <div class="setting">
+      <div class="setting-btn">
+        <i class="fa fa-gear"></i>
+      </div>
+      <div class="setting-container">
+        <div class="box head">
+          <div class="icon"><i class="fa fa-gear"></i></div>
+          <hr />
+          <span>Settings</span>
+        </div>
+        <div class="box colors">
+          <div class="info">
+            <i class="fa-solid fa-palette"></i>
+            <div class="text">
+              <h3>Colors</h3>
+              <p>Choose your favorite color</p>
+            </div>
+          </div>
+          <ul class="colors-list">
+            <li class="active" data-color="#C62828"></li>
+            <li data-color="#28a6c6"></li>
+            <li data-color="#28c69c"></li>
+            <li data-color="#c68928"></li>
+            <li data-color="#c62889"></li>
+          </ul>
+        </div>
+        <div class="box mode sun-moon">
+          <div class="info">
+            <i class="fa-solid fa-moon"></i>
+            <div class="text">
+              <h3>Mode</h3>
+              <p>Choose your preferred mode</p>
+            </div>
+          </div>
+
+          <div class="mode">
+            <span class=""><i class="fa-solid fa-moon"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Setting Side Bar -->
+
+    <!-- <div class="class">Click</div> -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,710 +87,985 @@
     <button class="arrow"><i class="fa-solid fa-arrow-up"></i></button>
     <!-- Start Header -->
     <header>
-        <nav>
-           <div class="logo"><a href="#">Boulder_53</a></div>
-           <div class="nav-links">
-               <i class="fa-solid fa-bars"></i>
-               <div class="links">
-                    <a href="#hero" class="active">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-               </div>
-           </div>
-        </nav>
+      <nav>
+        <div class="logo"><a href="#">BO</a></div>
+        <div class="nav-links">
+          <i class="fa-solid fa-bars"></i>
+          <div class="links">
+            <a href="#hero" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </nav>
     </header>
     <!-- End Header -->
 
     <!-- Start Main -->
     <main>
-        <!-- Start Hero Section -->
-        <section class="hero" id="hero">
-           <div class="info">
-              <span class="start">Hello, I'm</span>
-              <span class="name">Mohamed <span>Osama</span></span>
-              <span class="track">Front - End Developer</span>
-              <hr>
-              <p>I build clean, responsive and interactive web experiences.</p>
-              <div class="skills-t">
-                <div class="html skill">
-                    <i class="fa-brands fa-html5 fa-jello" style="color: rgb(255, 98, 59);"></i>
-                    <span>HTML</span>
+      <!-- Start Hero Section -->
+      <section class="hero" id="hero">
+        <div class="info">
+          <span class="start">Hello, I'm</span>
+          <span class="name">Mohamed <span>Osama</span></span>
+          <span class="track">Front - End Developer</span>
+          <hr />
+          <p>I build clean, responsive and interactive web experiences.</p>
+          <div class="skills-t">
+            <div class="html skill">
+              <i
+                class="fa-brands fa-html5 fa-jello"
+                style="color: rgb(255, 98, 59)"
+              ></i>
+              <span>HTML</span>
+            </div>
+            <div class="css skill">
+              <i
+                class="fa-brands fa-css3-alt fa-jello"
+                style="color: rgb(71, 39, 213)"
+              ></i>
+              <span>CSS</span>
+            </div>
+            <div class="js skill">
+              <i
+                class="fa-brands fa-square-js fa-jello"
+                style="color: rgb(255, 212, 59)"
+              ></i>
+              <span>JavaScript</span>
+            </div>
+          </div>
+          <button>
+            <a href="#projects"
+              >View My Project <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </button>
+        </div>
+        <div class="image">
+          <img src="images/profile-image.png" alt="profile-image" />
+        </div>
+      </section>
+      <!-- End Hero Section -->
+
+      <!-- Start About Me Section -->
+      <section class="about" id="about">
+        <div class="container">
+          <div class="image">
+            <img src="images/imge.png" alt="About Image" />
+          </div>
+          <div class="info">
+            <span class="first">ABOUT ME</span>
+            <h3 class="second">Hi, I'm</h3>
+            <h2 class="third">Mohamed Osama</h2>
+            <span class="track">Front-End Developer</span>
+            <p class="about-p">
+              I’m a 19 years old student at the Faculty of Science, Mansoura
+              University, majoring in Statistics & Computer Science. I started
+              my journey in web development with HTML & CSS & JavaScript, and
+              I’m currently learning React JS, with the goal of becoming a
+              professional full-stack developer and building my own projects and
+              future.
+            </p>
+            <div class="mixed-box">
+              <div class="study-box box">
+                <div class="icon">
+                  <i class="fa-solid fa-graduation-cap"></i>
                 </div>
-                <div class="css skill">
-                    <i class="fa-brands fa-css3-alt fa-jello" style="color: rgb(71, 39, 213);"></i>
-                    <span>CSS</span>
-                </div>
-                <div class="js skill">
-                    <i class="fa-brands fa-square-js fa-jello" style="color: rgb(255, 212, 59);"></i>
-                    <span>JavaScript</span>
+                <div class="text">
+                  <span>STUDYING AT</span>
+                  <h3>Mansoura University</h3>
+                  <p>Statistics & Computer Science</p>
                 </div>
               </div>
-              <button><a href="#projects">View My Project <i class="fa-solid fa-arrow-right"></i></a></button>
-           </div>
-           <div class="image">
-              <img src="images/profile-image.png" alt="profile-image">
-           </div>
-        </section>
-        <!-- End Hero Section -->
-
-        <!-- Start About Me Section -->
-        <section class="about" id="about">
-          <div class="container">
-            <div class="image">
-                <img src="images/imge.png" alt="About Image">
+              <div class="line"></div>
+              <div class="current-learn-box box">
+                <div class="icon">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <div class="text">
+                  <span>CURRENTLY LEARNING</span>
+                  <h3>React JS</h3>
+                  <p>Building Real Projects</p>
+                </div>
+              </div>
+              <div class="line last"></div>
+              <div class="location-box box">
+                <div class="icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="text">
+                  <span>LOCATION</span>
+                  <h3>Mansoura, Egypt</h3>
+                </div>
+              </div>
+            </div>
+            <button>
+              <a href="#contact"
+                >Let's Build Something Great<i
+                  class="fa-solid fa-arrow-right"
+                ></i
+              ></a>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- End About Me Section -->
+      <!-- Start Skills -->
+      <section class="skills" id="skills">
+        <div class="title">
+          <span class="first">MY</span>
+          <div class="title-name">SK<span>ILLS</span></div>
+          <div class="p">Technologies and tools i work with</div>
+        </div>
+        <div class="container">
+          <div class="skills-box">
+            <div class="skills-img">
+              <img src="images/Skill-img.jpeg" alt="skills image" />
             </div>
             <div class="info">
-                <span class="first">ABOUT ME</span>
-                <h3 class="second">Hi, I'm</h3>
-                <h2 class="third">Mohamed Osama</h2>
-                <span class="track">Front-End Developer</span>
-                <p class="about-p">
-                    I’m a 19 years old student at the Faculty of Science,
-                    Mansoura University, majoring in Statistics & Computer
-                    Science. I started my journey in web development with
-                    HTML & CSS, and I’m currently learning JavaScript,
-                    with the goal of becoming a professional full-stack
-                    developer and building my own projects and future.
-                </p>
-                <div class="mixed-box">
-                    <div class="study-box box">
-                      <div class="icon">
-                        <i class="fa-solid fa-graduation-cap"></i>
-                      </div>
-                      <div class="text">
-                        <span>STUDYING AT</span>
-                        <h3>Mansoura University</h3>
-                        <p>Statistics & Computer Science</p>
-                      </div>
-                    </div>
-                    <div class="line"></div>
-                    <div class="current-learn-box box">
-                      <div class="icon">
-                        <i class="fa-solid fa-code"></i>
-                      </div>
-                      <div class="text">
-                        <span>CURRENTLY LEARNING</span>
-                        <h3>JavaScript</h3>
-                        <p>Building Real Projects</p>
-                      </div>
-                    </div>
-                    <div class="line last"></div>
-                    <div class="location-box box">
-                      <div class="icon">
-                        <i class="fa-solid fa-location-dot"></i>
-                      </div>
-                      <div class="text">
-                        <span>LOCATION</span>
-                        <h3>Mansoura, Egypt</h3>
-                      </div>
-                    </div>
+              <h2>Turning ideas into</h2>
+              <h3>interactive experiences</h3>
+              <p>
+                I'm constantly learning and building to become a professional
+                web developer.
+              </p>
+              <div class="skills-line"></div>
+              <div class="details">
+                <div class="skill-box">
+                  <i class="fa-solid fa-code"></i>
+                  <span>5+</span>
+                  <p>Technologies</p>
                 </div>
-                <button><a href="#contact">Let's Build Something Great<i class="fa-solid fa-arrow-right"></i></a></button>
+                <div class="line-box"></div>
+                <div class="skill-box">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  <span>1+</span>
+                  <p>Year Learning</p>
+                </div>
+                <div class="line-box"></div>
+                <div class="skill-box">
+                  <i class="fa-solid fa-bullseye"></i>
+                  <span>∞</span>
+                  <p>Goals</p>
+                </div>
+              </div>
             </div>
-          </div>   
-        </section>
-        <!-- End About Me Section -->
-        <!-- Start Skills -->
-        <section class="skills" id="skills">
-          <div class="title">
-              <span class="first">MY</span>
-              <div class="title-name">SK<span>ILLS</span></div>
-              <div class="p">Technologies and tools i work with</div>
           </div>
-          <div class="container">
-            <div class="skills-box">
-              <div class="skills-img">
-                <img src="images/Skill-img.jpeg" alt="skills image">
+          <div class="skills-container">
+            <div class="skill-box">
+              <div class="icon">
+                <i class="fa-solid fa-desktop"></i>
+              </div>
+              <div class="skill-info">
+                <span class="skill-name">Frontend Development</span>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+              <span class="percentage" width="95%"
+                ><div class="per"></div
+              ></span>
+              <p class="per-num">95%</p>
+            </div>
+            <div class="skill-box">
+              <div class="icon">
+                <i class="fa-brands fa-react"></i>
+              </div>
+              <div class="skill-info">
+                <span class="skill-name">Frameworks & Libraries</span>
+                <div class="skills">
+                  <span>React</span>
+                  <span>Tailwind CSS</span>
+                </div>
+              </div>
+              <span class="percentage" width="45%"
+                ><div class="per"></div
+              ></span>
+              <p class="per-num">45%</p>
+            </div>
+            <div class="skill-box">
+              <div class="icon">
+                <i class="fa-solid fa-cube"></i>
+              </div>
+              <div class="skill-info">
+                <span class="skill-name">Tools & Package Managers</span>
+                <div class="skills">
+                  <span>Git</span>
+                  <span>GitHub</span>
+                </div>
+              </div>
+              <span class="percentage long" width="85%"
+                ><div class="per"></div
+              ></span>
+              <p class="per-num long-num">85%</p>
+            </div>
+            <div class="skill-box">
+              <div class="icon">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div class="skill-info">
+                <span class="skill-name">Backend & Databases</span>
+                <div class="skills">
+                  <span>Node.js</span>
+                  <span>MongoDB</span>
+                </div>
+              </div>
+              <span class="percentage" width="5%"><div class="per"></div></span>
+              <p class="per-num">5%</p>
+            </div>
+            <div class="skill-box">
+              <div class="icon">
+                <i class="fa-solid fa-paintbrush"></i>
+              </div>
+              <div class="skill-info">
+                <span class="skill-name">Desgin & UI/UX</span>
+                <div class="skills">
+                  <span>Figma</span>
+                  <span>Responsive Desgin</span>
+                </div>
+              </div>
+              <span class="percentage" width="65%"
+                ><div class="per"></div
+              ></span>
+              <p class="per-num">65%</p>
+            </div>
+            <div class="skill-box">
+              <div class="icon">
+                <i class="fa-solid fa-gear"></i>
+              </div>
+              <div class="skill-info">
+                <span class="skill-name">Other Skills</span>
+                <div class="skills">
+                  <span>VS Code</span>
+                  <span>Problem Solving</span>
+                </div>
+              </div>
+              <span class="percentage" width="80%"
+                ><div class="per"></div
+              ></span>
+              <p class="per-num">80%</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Skills -->
+      <!-- Start Projects -->
+      <section class="projects" id="projects">
+        <div class="container">
+          <div class="title">
+            <span class="first">MY Work</span>
+            <div class="title-name">P<span>ROJECTS</span></div>
+            <div class="p">
+              A collection of my personal projects that showcase my skills,
+              creativity, and passion for building modern web experiences.
+            </div>
+          </div>
+          <div class="classification-box">
+            <div class="class active all">
+              <span>All</span>
+            </div>
+            <div class="class website">
+              <span>Websites</span>
+            </div>
+            <div class="class ui">
+              <span>Ui Clones</span>
+            </div>
+            <div class="class landing">
+              <span>Landing Pages</span>
+            </div>
+            <div class="class platform">
+              <span>Platforms</span>
+            </div>
+          </div>
+          <div class="projects-container">
+            <div class="project-box landing-page">
+              <div class="image">
+                <img src="images/leon-img.png" alt="project image" />
               </div>
               <div class="info">
-                  <h2>Turning ideas into</h2>
-                  <h3>interactive experiences</h3>
-                  <p>I'm constantly learning and building to become a professional web developer.</p>
-                  <div class="skills-line"></div>
-                  <div class="details">
-                    <div class="skill-box">
-                      <i class="fa-solid fa-code"></i>
-                      <span>5+</span>
-                      <p>Technologies</p>
-                    </div>
-                    <div class="line-box"></div>
-                    <div class="skill-box">
-                      <i class="fa-solid fa-graduation-cap"></i> 
-                      <span>1+</span>
-                      <p>Year Learning</p>
-                    </div>
-                    <div class="line-box"></div>
-                    <div class="skill-box">
-                      <i class="fa-solid fa-bullseye" style="color: rgb(254, 40, 40);"></i>
-                      <span>∞</span>
-                      <p>Goals</p>
-                    </div>
+                <div class="project-type">Landing Page</div>
+                <h3 class="project-title">Leon Project</h3>
+                <p class="details">
+                  A modern and responsive website built with HTML5 and CSS3,
+                  featuring a clean layout, smooth animations, and a responsive
+                  design optimized for different screen sizes.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/Html_And_Css_Template_One/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/Html_And_Css_Template_One"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
                   </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
               </div>
             </div>
-            <div class="skills-container">
-              <div class="skill-box">
-                <div class="icon">
-                   <i class="fa-solid fa-desktop"></i>
-                </div>
-                <div class="skill-info">
-                   <span class="skill-name">Frontend Development</span>
-                   <div class="skills">
-                     <span>HTML</span>
-                     <span>CSS</span>
-                     <span>JavaScript</span>
-                   </div>
-                </div>
-                <span class="percentage" style="--width: 95%"></span>
-                <p class="per-num">95%</p>  
+
+            <div class="project-box landing-page">
+              <div class="image">
+                <img src="images/Landing-project-img.png" alt="project image" />
               </div>
-              <div class="skill-box">
-                <div class="icon">
-                   <i class="fa-brands fa-react"></i>
+              <div class="info">
+                <div class="project-type">Landing Page</div>
+                <h3 class="project-title">Boulder_53 | Portfolio</h3>
+                <p class="details">
+                  A personal portfolio website showcasing my skills, projects,
+                  and journey as a Front-End Developer, built with HTML, CSS,
+                  and JavaScript.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JAVASCRIPT</span>
                 </div>
-                <div class="skill-info">
-                   <span class="skill-name">Frameworks & Libraries</span>
-                   <div class="skills">
-                     <span>React</span>
-                     <span>Tailwind CSS</span>
-                   </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a href="#" class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a href="#" class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
                 </div>
-                <span class="percentage" style="--width: 45%"></span>
-                <p  class="per-num">45%</p>
-              </div>
-              <div class="skill-box">
-                <div class="icon">
-                   <i class="fa-solid fa-cube"></i>
-                </div>
-                <div class="skill-info">
-                   <span class="skill-name">Tools & Package Managers</span>
-                   <div class="skills">
-                     <span>Git</span>
-                     <span>GitHub</span>
-                   </div>
-                </div>
-                <span class="percentage long" style="--width: 85%"></span>
-                <p class="per-num  long-num">85%</p>
-              </div>
-              <div class="skill-box">
-                <div class="icon">
-                   <i class="fa-solid fa-database"></i>
-                </div>
-                <div class="skill-info">
-                   <span class="skill-name">Backend & Databases</span>
-                   <div class="skills">
-                     <span>Node.js</span>
-                     <span>MongoDB</span>
-                   </div>
-                </div>
-                <span class="percentage" style="--width: 5%"></span>
-                <p class="per-num">5%</p>
-              </div>
-              <div class="skill-box">
-                <div class="icon">
-                   <i class="fa-solid fa-paintbrush"></i>
-                </div>
-                <div class="skill-info">
-                  <span class="skill-name">Desgin & UI/UX</span>
-                   <div class="skills">
-                     <span>Figma</span>
-                     <span>Responsive Desgin</span>
-                   </div>
-                </div>
-                <span class="percentage" style="--width: 65%"></span>
-                <p class="per-num">65%</p>
-              </div>
-              <div class="skill-box">
-                <div class="icon">
-                   <i class="fa-solid fa-gear"></i>
-                </div>
-                <div class="skill-info">
-                   <span class="skill-name">Other Skills</span>
-                   <div class="skills">
-                     <span>VS Code</span>
-                     <span>Problem Solving</span>
-                   </div>
-                </div>
-                <span class="percentage" style="--width: 80%"></span>
-                <p class="per-num">80%</p>
               </div>
             </div>
-          </div>
-        </section>
-        <!-- End Skills -->
-        <!-- Start Projects -->
-        <section class="projects" id="projects">
-          <div class="container">
-            <div class="title">
-              <span class="first">MY Work</span>
-              <div class="title-name">P<span>ROJECTS</span></div>
-              <div class="p">A collection of my personal projects that showcase my skills, creativity, and passion for  building modern web experiences.</div>
-            </div>
-            <div class="classification-box">
-              <div class="class active all">
-                <span>All</span>
+
+            <div class="project-box ui-clone">
+              <div class="image">
+                <img src="images/Sign-in-img.png" alt="project image" />
               </div>
-              <div class="class website">
-                <span>Websites</span>
-              </div>
-              <div class="class ui">
-                <span>Ui Clones</span>
-              </div>
-              <div class="class landing">
-                <span>Landing Pages</span>
-              </div>
-              <div class="class platform">
-                <span>Platforms</span>
-              </div>
-            </div>
-            <div class="projects-container">
-              <div class="project-box landing-page">
-                <div class="image"><img src="images/leon-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Landing Page</div>
-                    <h3 class="project-title">Leon Project</h3>
-                    <p class="details">
-                      A modern and responsive website built with HTML5 and CSS3,
-                      featuring a clean layout, smooth animations,
-                      and a responsive design optimized for different screen sizes.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/Html_And_Css_Template_One/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/Html_And_Css_Template_One" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
+              <div class="info">
+                <div class="project-type">UI Clone</div>
+                <h3 class="project-title">Sign In Page</h3>
+                <p class="details">
+                  A clean and responsive sign-up interface built with HTML and
+                  CSS, featuring a simple layout and user-friendly form design.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JAVASCRIPT</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/Sign-Up-Project/"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/Sign-Up-Project"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
                 </div>
               </div>
- 
-              <div class="project-box landing-page">
-                <div class="image"><img src="images/Landing-project-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Landing Page</div>
-                    <h3 class="project-title">Boulder_53 | Portfolio</h3>
-                    <p class="details">
-                      A personal portfolio website showcasing my skills, projects, and journey
-                      as a Front-End Developer, built with HTML, CSS, and JavaScript.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                      <span>JAVASCRIPT</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="#" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="#" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box ui-clone">
-                <div class="image"><img src="images/Sign-in-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">UI Clone</div>
-                    <h3 class="project-title">Sign In Page</h3>
-                    <p class="details">
-                      A clean and responsive sign-up interface built with HTML and CSS,
-                      featuring a simple layout and user-friendly form design.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                      <span>JAVASCRIPT</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/Sign-Up-Project/" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/Sign-Up-Project" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box website">
-                <div class="image"><img src="images/boulder-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Website</div>
-                    <h3 class="project-title">Boulder_53 Project</h3>
-                    <p class="details">
-                      A modern and responsive website built with HTML5 and CSS3,
-                      featuring a clean design, organized sections,
-                      and engaging visual effects.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Two/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Two" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box website">
-                <div class="image"><img src="images/Zanith-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Website</div>
-                    <h3 class="project-title">Zanith Project</h3>
-                    <p class="details">
-                      A modern responsive website built with HTML and CSS,
-                      featuring a clean layout, elegant sections,
-                      and smooth visual effects.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Five/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Five" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box website">
-                <div class="image"><img src="images/kaspar-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Website</div>
-                    <h3 class="project-title">Kaspar Project</h3>
-                    <p class="details">
-                      A modern responsive website built with HTML and CSS,
-                      featuring a clean layout, well-structured sections,
-                      and smooth interactive effects.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Three/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Three" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box platform">
-                <div class="image"><img src="images/boulder-plate-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Platform</div>
-                    <h3 class="project-title">Boulder Platform Project</h3>
-                    <p class="details">
-                      A modern and responsive website built with HTML and CSS,
-                      featuring a clean layout, organized sections,
-                      and engaging visual effects.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Four/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Four" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box ui-clone">
-                <div class="image"><img src="images/High-to-do-list-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Ui Clone</div>
-                    <h3 class="project-title">High To-Do-List Project</h3>
-                    <p class="details">
-                      A dynamic To-Do List built with HTML, CSS, and JavaScript,
-                      allowing users to add, complete, delete,
-                      and manage their tasks easily.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>JavaScript</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/High-To-Do-List-Project/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/High-To-Do-List-Project" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box ui-clone">
-                <div class="image"><img src="images/to-do-list-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Ui Clone</div>
-                    <h3 class="project-title">To-Do-List Project</h3>
-                    <p class="details">
-                      A simple and responsive To-Do List built with HTML, CSS, and JavaScript,
-                      designed to help users organize and manage their daily tasks.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                      <span>JavaScript</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/To-Do-List-Project/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/To-Do-List-Project" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box ui-clone">
-                <div class="image"><img src="images/youtube-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Ui Clone</div>
-                    <h3 class="project-title">YouTube Clone Project</h3>
-                    <p class="details">
-                      A responsive YouTube-inspired interface built with HTML and CSS,
-                      featuring a clean layout, video cards, navigation,
-                      and a familiar user experience.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://boulder53.github.io/YouTube-Clone-Project/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/Boulder53/YouTube-Clone-Project" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box website">
-                <div class="image"><img src="images/al-khudairi-decor-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Website</div>
-                    <h3 class="project-title">Al-Khudairi Decor Project</h3>
-                    <p class="details">
-                      A professional website for a decoration and painting company,
-                      featuring a modern responsive design, service showcase,
-                      contact options, and social media integration.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                      <span>JavaScript</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://boulder53.github.io/Al-Khudairi-Decor/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/Boulder53/Al-Khudairi-Decor" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box ui-clone">
-                <div class="image"><img src="images/simple-sign-up-img.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Ui Clone</div>
-                    <h3 class="project-title">Simple Sign-Up Project</h3>
-                    <p class="details">
-                      A simple and responsive sign-up interface built with HTML and CSS,
-                      featuring a clean layout and user-friendly form design.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://boulder53.github.io/Simple-Sign-Up-Project/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/Boulder53/Simple-Sign-Up-Project" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-              <div class="project-box website">
-                <div class="image"><img src="images/Template_Six.png" alt="project image"></div>
-                <div class="info">
-                    <div class="project-type">Website</div>
-                    <h3 class="project-title">Special Website Project</h3>
-                    <p class="details">
-                      A simple and responsive Website built with HTML, CSS,And JavaScript
-                      featuring a clean layout and Active Verion.
-                    </p>
-                    <div class="skills">
-                      <span>HTML</span>
-                      <span>CSS</span>
-                      <span>JS</span>
-                    </div>
-                    <div class="buttons">
-                      <div class="first-buttons">
-                        <a href="https://moh9180812-cyber.github.io/Html_Css_JS_Template_Six/" target="_blank" class="live-button"><i class="fa-solid fa-up-right-from-square"></i>Live</a>
-                        <a href="https://github.com/moh9180812-cyber/Html_Css_JS_Template_Six" target="_blank" class="github-button"><i class="fa-brands fa-github"></i>GitHub</a>
-                      </div>
-                      <div class="second-button">
-                        <a href="#" class="details-button"><i class="fa-solid fa-arrow-right"></i></a>
-                      </div>
-                    </div>
-                </div>
-              </div>
-
-
-            </div>
-            <a href="https://github.com/moh9180812-cyber" target="_blank" class="github-profile"><i class="fa-brands fa-github"></i><span>View More on GitHub</span><i class="fa-solid fa-arrow-right"></i></a>
-          </div>
-        </section>
-        <!-- End Projects -->
-        <!-- Start Contact -->
-        <section class="contact" id="contact">
-          <div class="container">
-            <div class="main-head">
-              <span>GET IN TOUCH</span>
-              <h3 class="sec-title">Contact <span>Me</span></h3>
-              <p class="main-head-del">
-                Have a project in mind, a question, or just want to say hi?
-                Feel free to reach out -- I'm always open to new opportunties and colaborations.
-              </p>
             </div>
 
-            <div class="contact-container">
-              <div class="details">
-                <div class="my-details">
-                  <div class="box">
-                    <div class="icon"><i class="fa-regular fa-envelope"></i></div>
-                    <div class="info">
-                      <span>Email</span>
-                      <p>moh9180812@gmail.com</p>
-                    </div>                    
-                  </div>
-
-                  <div class="box">
-                    <div class="icon"><i class="fa-solid fa-phone"></i></div>
-                    <div class="info">
-                      <span>Phone</span>
-                      <p>+20 103 297 8488</p>
-                    </div>                    
-                  </div>
-
-                  <div class="box">
-                    <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
-                    <div class="info">
-                      <span>Location</span>
-                      <p>Markaz Sherbin, Dakahlia, Egypt</p>
-                    </div>                    
-                  </div>
-
-                  <div class="box">
-                    <div class="icon"><i class="fa-solid fa-clock"></i></div>
-                    <div class="info">
-                      <span>Availabilty</span>
-                      <p>mon - fri | 10:00 AM (EET)</p>
-                    </div>                    
-                  </div>
-
+            <div class="project-box website">
+              <div class="image">
+                <img src="images/boulder-img.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Website</div>
+                <h3 class="project-title">Boulder_53 Project</h3>
+                <p class="details">
+                  A modern and responsive website built with HTML5 and CSS3,
+                  featuring a clean design, organized sections, and engaging
+                  visual effects.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
                 </div>
-                <div class="social">
-                  <div class="head">
-                    <h3>Follow Me</h3>
-                    <p>Let's connect on social media !</p>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Two/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Two"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
                   </div>
-                  <div class="social-links">
-                    <div class="link"><a class="git" href="https://github.com/moh9180812-cyber"><i class="fa-brands fa-github"></i></a></div>
-                    <div class="link"><a class="in" href="https://www.linkedin.com/in/mohamed-osama-729365387?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin-in"></i></a></div>
-                    <div class="link"><a class="insta" href="https://www.instagram.com/boulder_53?cplk=cWEwOTg4a3dhOThk"><i class="fa-brands fa-instagram"></i></a></div>
-                    <div class="link"><a class="face" href="https://www.facebook.com/share/1EKQdhoJML/"><i class="fa-brands fa-facebook-f"></i></a></div>
-                    <div class="link"><a class="you" href="https://youtube.com/@boulderr53?si=_bsE21yjrgP8G2xh"><i class="fa-brands fa-youtube"></i></a></div>
-                    <div class="link"><a class="twit" href="https://x.com/MOsama51040"><i class="fa-brands fa-x-twitter"></i></a></div>
-                    <div class="link"><a class="tik" href="https://www.tiktok.com/@m.boulder_53?_r=1&_t=ZS-9AqQ1ST9iCq"><i class="fa-brands fa-tiktok"></i></a></div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
                   </div>
                 </div>
               </div>
+            </div>
 
-              <div class="form">
-                <form id="contact-form">
-                  <div class="first-line">
-                    <div class="name-input">
-                      <i class="fa-regular fa-user"></i>
-                      <input type="text" name="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="email-input">
-                      <i class="fa-regular fa-envelope"></i>
-                      <input type="email" name="subject" placeholder="Your Email" required>
-                    </div>
-                  </div>
-                  <div class="second-line">
-                    <div class="subject-input">
-                      <i class="fa-solid fa-file-lines"></i>
-                      <input type="text" name="subject" placeholder="Subject" required>
-                    </div>
-                  </div>
-                  <div class="third-line">
-                    <div class="text-input">
-                      <i class="fa-solid fa-comment-dots"></i>
-                      <textarea name="messagge" placeholder="Your Message ..." required></textarea>
-                    </div>
-                  </div>
-                  <div class="forth-line">
-                      <i class="fa-solid fa-paper-plane"></i>
-                      <input type="submit" value="Send Message">
-                  </div>
-                </form>
-                <p id="form-status" role="status" aria-live="polite"></p>
+            <div class="project-box website">
+              <div class="image">
+                <img src="images/Zanith-img.png" alt="project image" />
               </div>
+              <div class="info">
+                <div class="project-type">Website</div>
+                <h3 class="project-title">Zanith Project</h3>
+                <p class="details">
+                  A modern responsive website built with HTML and CSS, featuring
+                  a clean layout, elegant sections, and smooth visual effects.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Five/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Five"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
 
+            <div class="project-box website">
+              <div class="image">
+                <img src="images/kaspar-img.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Website</div>
+                <h3 class="project-title">Kaspar Project</h3>
+                <p class="details">
+                  A modern responsive website built with HTML and CSS, featuring
+                  a clean layout, well-structured sections, and smooth
+                  interactive effects.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Three/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Three"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box platform">
+              <div class="image">
+                <img src="images/boulder-plate-img.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Platform</div>
+                <h3 class="project-title">Boulder Platform Project</h3>
+                <p class="details">
+                  A modern and responsive website built with HTML and CSS,
+                  featuring a clean layout, organized sections, and engaging
+                  visual effects.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/Html_And_Css_Template_Four/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/Html_And_Css_Template_Four"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box ui-clone">
+              <div class="image">
+                <img src="images/High-to-do-list-img.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Ui Clone</div>
+                <h3 class="project-title">High To-Do-List Project</h3>
+                <p class="details">
+                  A dynamic To-Do List built with HTML, CSS, and JavaScript,
+                  allowing users to add, complete, delete, and manage their
+                  tasks easily.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/High-To-Do-List-Project/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/High-To-Do-List-Project"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box ui-clone">
+              <div class="image">
+                <img src="images/to-do-list-img.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Ui Clone</div>
+                <h3 class="project-title">To-Do-List Project</h3>
+                <p class="details">
+                  A simple and responsive To-Do List built with HTML, CSS, and
+                  JavaScript, designed to help users organize and manage their
+                  daily tasks.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/To-Do-List-Project/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/To-Do-List-Project"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box ui-clone">
+              <div class="image">
+                <img src="images/youtube-img.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Ui Clone</div>
+                <h3 class="project-title">YouTube Clone Project</h3>
+                <p class="details">
+                  A responsive YouTube-inspired interface built with HTML and
+                  CSS, featuring a clean layout, video cards, navigation, and a
+                  familiar user experience.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://boulder53.github.io/YouTube-Clone-Project/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/Boulder53/YouTube-Clone-Project"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box website">
+              <div class="image">
+                <img
+                  src="images/al-khudairi-decor-img.png"
+                  alt="project image"
+                />
+              </div>
+              <div class="info">
+                <div class="project-type">Website</div>
+                <h3 class="project-title">Al-Khudairi Decor Project</h3>
+                <p class="details">
+                  A professional website for a decoration and painting company,
+                  featuring a modern responsive design, service showcase,
+                  contact options, and social media integration.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://boulder53.github.io/Al-Khudairi-Decor/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/Boulder53/Al-Khudairi-Decor"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box ui-clone">
+              <div class="image">
+                <img src="images/simple-sign-up-img.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Ui Clone</div>
+                <h3 class="project-title">Simple Sign-Up Project</h3>
+                <p class="details">
+                  A simple and responsive sign-up interface built with HTML and
+                  CSS, featuring a clean layout and user-friendly form design.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://boulder53.github.io/Simple-Sign-Up-Project/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/Boulder53/Simple-Sign-Up-Project"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-box website">
+              <div class="image">
+                <img src="images/Template_Six.png" alt="project image" />
+              </div>
+              <div class="info">
+                <div class="project-type">Website</div>
+                <h3 class="project-title">Special Website Project</h3>
+                <p class="details">
+                  A simple and responsive Website built with HTML, CSS,And
+                  JavaScript featuring a clean layout and Active Verion.
+                </p>
+                <div class="skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JS</span>
+                </div>
+                <div class="buttons">
+                  <div class="first-buttons">
+                    <a
+                      href="https://moh9180812-cyber.github.io/Html_Css_JS_Template_Six/"
+                      target="_blank"
+                      class="live-button"
+                      ><i class="fa-solid fa-up-right-from-square"></i>Live</a
+                    >
+                    <a
+                      href="https://github.com/moh9180812-cyber/Html_Css_JS_Template_Six"
+                      target="_blank"
+                      class="github-button"
+                      ><i class="fa-brands fa-github"></i>GitHub</a
+                    >
+                  </div>
+                  <div class="second-button">
+                    <a href="#" class="details-button"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </section> 
-        <!-- End Contact -->
+          <a
+            href="https://github.com/moh9180812-cyber"
+            target="_blank"
+            class="github-profile"
+            ><i class="fa-brands fa-github"></i><span>View More on GitHub</span
+            ><i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+      <!-- End Projects -->
+      <!-- Start Contact -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <div class="main-head">
+            <span>GET IN TOUCH</span>
+            <h3 class="sec-title">Contact <span>Me</span></h3>
+            <p class="main-head-del">
+              Have a project in mind, a question, or just want to say hi? Feel
+              free to reach out -- I'm always open to new opportunties and
+              colaborations.
+            </p>
+          </div>
+
+          <div class="contact-container">
+            <div class="details">
+              <div class="my-details">
+                <div class="box">
+                  <div class="icon"><i class="fa-regular fa-envelope"></i></div>
+                  <div class="info">
+                    <span>Email</span>
+                    <p>moh9180812@gmail.com</p>
+                  </div>
+                </div>
+
+                <div class="box">
+                  <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                  <div class="info">
+                    <span>Phone</span>
+                    <p>+20 103 297 8488</p>
+                  </div>
+                </div>
+
+                <div class="box">
+                  <div class="icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div class="info">
+                    <span>Location</span>
+                    <p>Markaz Sherbin, Dakahlia, Egypt</p>
+                  </div>
+                </div>
+
+                <div class="box">
+                  <div class="icon"><i class="fa-solid fa-clock"></i></div>
+                  <div class="info">
+                    <span>Availabilty</span>
+                    <p>mon - fri | 10:00 AM (EET)</p>
+                  </div>
+                </div>
+              </div>
+              <div class="social">
+                <div class="head">
+                  <h3>Follow Me</h3>
+                  <p>Let's connect on social media !</p>
+                </div>
+                <div class="social-links">
+                  <div class="link">
+                    <a class="git" href="https://github.com/moh9180812-cyber"
+                      ><i class="fa-brands fa-github"></i
+                    ></a>
+                  </div>
+                  <div class="link">
+                    <a
+                      class="in"
+                      href="https://www.linkedin.com/in/mohamed-osama-729365387?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                      ><i class="fa-brands fa-linkedin-in"></i
+                    ></a>
+                  </div>
+                  <div class="link">
+                    <a
+                      class="insta"
+                      href="https://www.instagram.com/boulder_53?cplk=cWEwOTg4a3dhOThk"
+                      ><i class="fa-brands fa-instagram"></i
+                    ></a>
+                  </div>
+                  <div class="link">
+                    <a
+                      class="face"
+                      href="https://www.facebook.com/share/1EKQdhoJML/"
+                      ><i class="fa-brands fa-facebook-f"></i
+                    ></a>
+                  </div>
+                  <div class="link">
+                    <a
+                      class="you"
+                      href="https://youtube.com/@boulderr53?si=_bsE21yjrgP8G2xh"
+                      ><i class="fa-brands fa-youtube"></i
+                    ></a>
+                  </div>
+                  <div class="link">
+                    <a class="twit" href="https://x.com/MOsama51040"
+                      ><i class="fa-brands fa-x-twitter"></i
+                    ></a>
+                  </div>
+                  <div class="link">
+                    <a
+                      class="tik"
+                      href="https://www.tiktok.com/@m.boulder_53?_r=1&_t=ZS-9AqQ1ST9iCq"
+                      ><i class="fa-brands fa-tiktok"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form">
+              <form id="contact-form">
+                <div class="first-line">
+                  <div class="name-input">
+                    <i class="fa-regular fa-user"></i>
+                    <input
+                      type="text"
+                      name="name"
+                      placeholder="Your Name"
+                      required
+                    />
+                  </div>
+                  <div class="email-input">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input
+                      type="email"
+                      name="subject"
+                      placeholder="Your Email"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="second-line">
+                  <div class="subject-input">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <input
+                      type="text"
+                      name="subject"
+                      placeholder="Subject"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="third-line">
+                  <div class="text-input">
+                    <i class="fa-solid fa-comment-dots"></i>
+                    <textarea
+                      name="messagge"
+                      placeholder="Your Message ..."
+                      required
+                    ></textarea>
+                  </div>
+                </div>
+                <div class="forth-line">
+                  <i class="fa-solid fa-paper-plane"></i>
+                  <input type="submit" value="Send Message" />
+                </div>
+              </form>
+              <p id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Contact -->
     </main>
     <!-- End Main -->
     <!-- Start Footer -->
@@ -747,15 +1080,56 @@
                 <p>Front-End Developer</p>
               </div>
             </div>
-            <p>Building clean, responsive, and modern web experiences. Always learning, always improving.</p>
+            <p>
+              Building clean, responsive, and modern web experiences. Always
+              learning, always improving.
+            </p>
             <div class="links">
-                <div class="link"><a class="git" href="https://github.com/moh9180812-cyber"><i class="fa-brands fa-github"></i></a></div>
-                <div class="link"><a class="in" href="https://www.linkedin.com/in/mohamed-osama-729365387?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin-in"></i></a></div>
-                <div class="link"><a class="insta" href="https://www.instagram.com/boulder_53?cplk=cWEwOTg4a3dhOThk"><i class="fa-brands fa-instagram"></i></a></div>
-                <div class="link"><a class="face" href="https://www.facebook.com/share/1EKQdhoJML/"><i class="fa-brands fa-facebook-f"></i></a></div>
-                <div class="link"><a class="you" href="https://youtube.com/@boulderr53?si=_bsE21yjrgP8G2xh"><i class="fa-brands fa-youtube"></i></a></div>
-                <div class="link"><a class="twit" href="https://x.com/MOsama51040"><i class="fa-brands fa-x-twitter"></i></a></div>
-                <div class="link"><a class="tik" href="https://www.tiktok.com/@m.boulder_53?_r=1&_t=ZS-9AqQ1ST9iCq"><i class="fa-brands fa-tiktok"></i></a></div>
+              <div class="link">
+                <a class="git" href="https://github.com/moh9180812-cyber"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+              </div>
+              <div class="link">
+                <a
+                  class="in"
+                  href="https://www.linkedin.com/in/mohamed-osama-729365387?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+              </div>
+              <div class="link">
+                <a
+                  class="insta"
+                  href="https://www.instagram.com/boulder_53?cplk=cWEwOTg4a3dhOThk"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+              <div class="link">
+                <a
+                  class="face"
+                  href="https://www.facebook.com/share/1EKQdhoJML/"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </div>
+              <div class="link">
+                <a
+                  class="you"
+                  href="https://youtube.com/@boulderr53?si=_bsE21yjrgP8G2xh"
+                  ><i class="fa-brands fa-youtube"></i
+                ></a>
+              </div>
+              <div class="link">
+                <a class="twit" href="https://x.com/MOsama51040"
+                  ><i class="fa-brands fa-x-twitter"></i
+                ></a>
+              </div>
+              <div class="link">
+                <a
+                  class="tik"
+                  href="https://www.tiktok.com/@m.boulder_53?_r=1&_t=ZS-9AqQ1ST9iCq"
+                  ><i class="fa-brands fa-tiktok"></i
+                ></a>
+              </div>
             </div>
           </div>
           <div class="easy-scroll box">
@@ -792,26 +1166,36 @@
                   <p>Markaz Sherbin, Dakahlia, Egypt</p>
                 </div>
               </div>
-            </div>  
+            </div>
           </div>
           <div class="stay-update box">
             <h3 class="head">Stay Updated</h3>
             <p>Get the latest updates about my projects, skills and more!</p>
             <form id="subscribe-form">
-              <input type="email" name="email" placeholder="Your Email Address" required>
-              <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email Address"
+                required
+              />
+              <button type="submit">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
             </form>
           </div>
         </div>
       </div>
       <div class="small-footer">
-        <p>© 2026 <span>Boulder_53</span>. All Rights Reserved.</p>  
+        <p>© 2026 <span>Boulder_53</span>. All Rights Reserved.</p>
       </div>
-    </footer> 
+    </footer>
     <!-- End Footer -->
-     <!-- <marquee behavior="" direction=""><span>Html</span><span>css</span><span>javascript</span></marquee> -->
+    <!-- <marquee behavior="" direction=""><span>Html</span><span>css</span><span>javascript</span></marquee> -->
 
     <script src="Script_Files/main.js"></script>
     <script src="Script_Files/form.js"></script>
+    <script src="Script_Files/mode.js"></script>
+    <script src="Script_Files/load-skills.js"></script>
+  </body>
 </body>
 </html>

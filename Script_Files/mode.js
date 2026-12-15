@@ -1,0 +1,28 @@
+let light = document.querySelector(".setting-container .mode span");
+let lightIcon = document.querySelector(".setting-container .mode span i");
+
+let sun = "sun";
+let moon = "moon";
+light.addEventListener("click", () => {
+  lightIcon.classList.toggle("fa-moon");
+  lightIcon.classList.toggle("fa-sun");
+
+  document.body.classList.toggle("light");
+  light.classList.toggle("light");
+  lightIcon.classList.toggle(lightIcon.classList[1].slice(3) == sun);
+  if (light.className === "light") {
+    document.documentElement.style.setProperty("--bg-color", "white");
+    document.documentElement.style.setProperty("--text-color", "#555353");
+    document.documentElement.style.setProperty("--secondary-bg", "#eee");
+    document.documentElement.style.setProperty("--nav-text-color", "#f5f2f2");
+    document.documentElement.style.setProperty("--text-skill-color", "white");
+    document.documentElement.style.setProperty("--setting-i-color", "#555353");
+  } else if (light.className !== "light") {
+    document.documentElement.style.setProperty("--bg-color", "#0d0d0d");
+    document.documentElement.style.setProperty("--text-color", "#f5f5f5");
+    document.documentElement.style.setProperty("--secondary-bg", "#151515");
+    document.documentElement.style.setProperty("--nav-text-color", "#777");
+    document.documentElement.style.setProperty("--text-skill-color", "#555353");
+    document.documentElement.style.setProperty("--setting-i-color", "#777");
+  }
+});

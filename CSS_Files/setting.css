@@ -1,0 +1,204 @@
+html {
+  scroll-behavior: smooth;
+}
+:root {
+  --bg-color: #0d0d0d;
+  --secondary-bg: #151515;
+
+  --primary-color: #c62828;
+  --primary-hover: #e53935;
+
+  --text-color: #f5f5f5;
+  --secondary-text: #a7a7a7;
+
+  --local-family: "roboto";
+
+  --border-color: #292929;
+
+  --text-skill-color: #ded9d9;
+
+  --nav-text-color: #777;
+
+  --setting-i-color: #777;
+}
+* {
+  box-sizing: border-box;
+}
+
+/* Start Style Of Setting Side */
+.setting {
+  position: fixed;
+  left: -250px;
+  top: 30vh;
+  height: fit-content;
+  width: 200px;
+  background-color: #373636e8;
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  transition: 0.3s;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  border-left: none;
+  width: fit-content;
+}
+.setting.open {
+  left: 20px;
+}
+.setting .setting-btn {
+  position: absolute;
+  right: -40px;
+  top: 0px;
+  background-color: var(--setting-i-color);
+  width: fit-content;
+  height: fit-content;
+  border-radius: 10px;
+  transition: 0.5s;
+  padding: 5px;
+}
+.setting .setting-btn i {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--bg-color);
+  font-size: 20px;
+}
+.setting .setting-container {
+  padding: 20px;
+}
+.setting .setting-container .head {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.setting .setting-container .icon {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background-color: #383636;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.setting .setting-container .icon i {
+  color: white;
+  font-size: 20px;
+}
+.setting .setting-container .head {
+  padding-bottom: 15px;
+}
+.setting .setting-container .head hr {
+  width: 2px;
+  height: 20px;
+  padding: 0;
+  margin: 0;
+  background-color: white;
+}
+.setting .setting-container .head span {
+  font-size: 20px;
+  color: white;
+}
+.setting .setting-container .box .info {
+  display: flex;
+  gap: 10px;
+}
+.setting .setting-container .box .info i {
+  color: white;
+  font-size: 24px;
+}
+.setting .setting-container .box .info h3 {
+  color: #fff;
+  margin: 0;
+}
+.setting .setting-container .box .info p {
+  margin: 0;
+  font-size: 13px;
+  color: #bfbfbf;
+}
+.setting .setting-container .colors {
+  padding: 15px 0;
+  border-top: 1px solid white;
+  border-bottom: 1px solid white;
+}
+.setting .setting-container .colors-list {
+  display: flex;
+  padding: 0;
+  list-style: none;
+  gap: 15px;
+  margin-bottom: 0;
+}
+.setting .setting-container .colors-list li {
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+.setting .setting-container .colors-list li.active {
+  box-shadow:
+    1px 1px 10px attr(data-color type(<color>), black),
+    -1px -1px 10px attr(data-color type(<color>), black);
+  border-color: white;
+}
+.setting .setting-container .colors-list li:nth-child(1) {
+  background-color: attr(data-color type(<color>), black);
+}
+.setting .setting-container .colors-list li:nth-child(2) {
+  background-color: attr(data-color type(<color>), black);
+}
+.setting .setting-container .colors-list li:nth-child(3) {
+  background-color: attr(data-color type(<color>), black);
+}
+.setting .setting-container .colors-list li:nth-child(4) {
+  background-color: attr(data-color type(<color>), black);
+}
+.setting .setting-container .colors-list li:nth-child(5) {
+  background-color: attr(data-color type(<color>), black);
+}
+
+.setting .setting-container .fonts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.setting .setting-container .fonts ul {
+  list-style: none;
+  padding: 0;
+  color: var(--text-color);
+}
+.setting .setting-container .sun-moon {
+  padding-top: 15px;
+}
+.setting .setting-container .mode .mode {
+  color: white;
+  display: flex;
+  gap: 40px;
+  margin-top: 10px;
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+}
+.setting .setting-container .mode .mode span {
+  font-size: 20px;
+  border-radius: 25px;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 35px;
+  background-color: #41494d;
+}
+.setting .setting-container .mode .mode span i.fa-sun {
+  color: rgb(255, 115, 0);
+  transition: 0.3s;
+}
+.setting .setting-container .mode .mode .light i {
+  color: black;
+}
+/* End Style Of Setting Side */
