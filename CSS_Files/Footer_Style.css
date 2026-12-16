@@ -23,11 +23,6 @@ html {
 
   --setting-i-color: #777;
 }
-* {
-  box-sizing: border-box;
-  font-family: var(--local-family);
-}
-
 /* Start Style of Footer */
 footer .big-footer {
   display: flex;
@@ -39,7 +34,6 @@ footer .big-footer {
 @media (max-width: 991px) {
   footer .big-footer {
     justify-content: center;
-    /* column-gap: 20px; */
   }
   footer .big-footer .box {
     min-width: 50% !important;

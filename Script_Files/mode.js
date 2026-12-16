@@ -36,8 +36,6 @@ let lightMood = () => {
 window.addEventListener("load", () => {
   if (localStorage.getItem("mode") === "light") {
     lightMood();
-  } else if (localStorage.getItem("mode") === "dark") {
-    console.log("dark");
   }
 });
 light.addEventListener("click", () => {

@@ -22,10 +22,6 @@ html {
   --setting-i-color: #777;
   --logo-bg-color: #383635;
 }
-* {
-  box-sizing: border-box;
-}
-
 /* Start Style Of Setting Side */
 .setting {
   position: fixed;
