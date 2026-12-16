@@ -3,7 +3,10 @@ let lightIcon = document.querySelector(".setting-container .mode span i");
 
 let sun = "sun";
 let moon = "moon";
-light.addEventListener("click", () => {
+if (localStorage.getItem("mode") !== "light") {
+  localStorage.setItem("mode", "dark");
+}
+let lightMood = () => {
   lightIcon.classList.toggle("fa-moon");
   lightIcon.classList.toggle("fa-sun");
 
@@ -11,6 +14,7 @@ light.addEventListener("click", () => {
   light.classList.toggle("light");
   lightIcon.classList.toggle(lightIcon.classList[1].slice(3) == sun);
   if (light.className === "light") {
+    localStorage.setItem("mode", "light");
     document.documentElement.style.setProperty("--bg-color", "white");
     document.documentElement.style.setProperty("--text-color", "#555353");
     document.documentElement.style.setProperty("--secondary-bg", "#eee");
@@ -18,6 +22,7 @@ light.addEventListener("click", () => {
     document.documentElement.style.setProperty("--text-skill-color", "white");
     document.documentElement.style.setProperty("--setting-i-color", "#555353");
   } else if (light.className !== "light") {
+    localStorage.setItem("mode", "dark");
     document.documentElement.style.setProperty("--bg-color", "#0d0d0d");
     document.documentElement.style.setProperty("--text-color", "#f5f5f5");
     document.documentElement.style.setProperty("--secondary-bg", "#151515");
@@ -25,4 +30,14 @@ light.addEventListener("click", () => {
     document.documentElement.style.setProperty("--text-skill-color", "#555353");
     document.documentElement.style.setProperty("--setting-i-color", "#777");
   }
+};
+window.addEventListener("load", () => {
+  if (localStorage.getItem("mode") === "light") {
+    lightMood();
+  } else if (localStorage.getItem("mode") === "dark") {
+    console.log("dark");
+  }
+});
+light.addEventListener("click", () => {
+  lightMood();
 });

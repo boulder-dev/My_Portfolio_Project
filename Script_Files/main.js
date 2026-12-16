@@ -134,7 +134,6 @@ document
     if (document.querySelector(".setting").classList[1] === "open") {
       document.querySelector(".setting .setting-btn").style =
         "right: 5px ; top : 5px ; border-radius: 50%";
-      console.log("open");
     } else {
       document.querySelector(".setting .setting-btn").style =
         "right: -40px; top: 0";
