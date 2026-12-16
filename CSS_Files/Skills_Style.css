@@ -18,6 +18,10 @@ html {
   --text-skill-color: #ded9d9;
 
   --nav-text-color: #777;
+
+  --logo-bg-color: #383635;
+
+  --setting-i-color: #777;
 }
 * {
   box-sizing: border-box;

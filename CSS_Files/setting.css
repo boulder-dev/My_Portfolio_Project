@@ -20,6 +20,7 @@ html {
   --nav-text-color: #777;
 
   --setting-i-color: #777;
+  --logo-bg-color: #383635;
 }
 * {
   box-sizing: border-box;

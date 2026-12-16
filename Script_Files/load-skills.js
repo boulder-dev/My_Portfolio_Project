@@ -11,3 +11,16 @@ window.addEventListener("scroll", () => {
     }
   }
 });
+history.scrollRestoration = "manual";
+window.addEventListener("scroll", () => {
+  localStorage.setItem("position", window.scrollY);
+});
+
+window.addEventListener("load", () => {
+  const savedPosition = localStorage.getItem("position");
+  if (savedPosition !== null) {
+    setTimeout(() => {
+      window.scrollTo(0, Number(savedPosition));
+    }, 1000);
+  }
+});
