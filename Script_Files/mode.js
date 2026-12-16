@@ -22,6 +22,7 @@ let lightMood = () => {
     document.documentElement.style.setProperty("--text-skill-color", "white");
     document.documentElement.style.setProperty("--setting-i-color", "#555353");
     document.documentElement.style.setProperty("--logo-bg-color", "#3c3939e3");
+    document.documentElement.style.setProperty("--github-color", "black");
   } else if (light.className !== "light") {
     localStorage.setItem("mode", "dark");
     document.documentElement.style.setProperty("--bg-color", "#0d0d0d");
@@ -31,6 +32,7 @@ let lightMood = () => {
     document.documentElement.style.setProperty("--text-skill-color", "#555353");
     document.documentElement.style.setProperty("--setting-i-color", "#777");
     document.documentElement.style.setProperty("--logo-bg-color", "#383635");
+    document.documentElement.style.setProperty("--github-color", "white");
   }
 };
 window.addEventListener("load", () => {

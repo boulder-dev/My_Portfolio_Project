@@ -21,6 +21,8 @@ html {
   --logo-bg-color: #383635;
 
   --setting-i-color: #777;
+
+  --github-color: white;
 }
 /* Start Hero Section */
 .hero {
@@ -119,6 +121,9 @@ html {
 .hero .info .skills-t .skill i {
   font-size: 50px;
   margin-bottom: 5px;
+}
+.hero .info .skills-t .github i {
+  color: var(--github-color);
 }
 .hero button {
   width: fit-content;
