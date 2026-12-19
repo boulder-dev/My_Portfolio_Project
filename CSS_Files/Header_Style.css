@@ -102,15 +102,15 @@ header nav {
 header nav .logo {
   transition: 0.3s;
 }
-header nav .logo a {
-  background-color: var(--primary-color);
-  color: white;
-  font-size: 20px;
-  font-weight: bold;
-  text-decoration: none;
-  padding: 10px;
+header nav .logo img {
+  width: 50px;
   border-radius: 10px;
-  transition: 0.3s;
+}
+header nav .logo a {
+  border-radius: 10px;
+  width: fit-content;
+  height: fit-content;
+  display: block;
 }
 header nav .logo a:hover {
   box-shadow:
