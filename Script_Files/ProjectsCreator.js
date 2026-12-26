@@ -60,7 +60,7 @@ const projectsBoxs = projects.forEach((project) => {
   let firstBtn = document.createElement("a");
   firstBtn.className = "live-button";
   firstBtn.innerHTML = "Live";
-  firstBtn.setAttribute("src", project.livsDemoUrl);
+  firstBtn.href = project.livsDemoUrl;
   firstBtn.setAttribute("target", "_blank");
 
   let firstBtnIcon = document.createElement("i");
@@ -72,7 +72,7 @@ const projectsBoxs = projects.forEach((project) => {
   let secondBtn = document.createElement("a");
   secondBtn.className = "github-button";
   secondBtn.innerHTML = "GitHub";
-  secondBtn.setAttribute("src", project.githubRepoUrl);
+  secondBtn.href = project.githubRepoUrl;
   secondBtn.setAttribute("target", "_blank");
 
   let secondBtnIcon = document.createElement("i");
