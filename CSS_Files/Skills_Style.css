@@ -249,6 +249,14 @@ html {
   margin: 0;
   background: transparent;
 }
+@media (max-width: 700px) {
+  .skills .container .skills-container .skill-box .skill-info .skill-name {
+    font-size: 14px;
+  }
+  .skills .container .skills-container .skill-box .skill-info .skills span {
+    font-size: 11px;
+  }
+}
 .skills .container .skills-container .skill-box .skill-info .skills {
   display: flex;
   flex-direction: row;
