@@ -2,7 +2,7 @@
 
 My personal frontend portfolio: a responsive one-page site that introduces me, my skills and my projects.
 
-**Live demo:** https://boulder-dev.github.io/My_Portfolio_Project/
+**Live demo:** https://boulder-dev.vercel.app
 
 ## Features
 - Sections: hero, about, skills, projects, contact
