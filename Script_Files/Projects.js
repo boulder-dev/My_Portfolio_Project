@@ -1,7 +1,7 @@
 export let projects = [
   {
     id: 1,
-    imgUrl: "../images/leon-img.png",
+    imgUrl: "./images/leon-img.png",
     typeText: "Landing Page",
     typeClassName: "landing-page",
     title: "Leon Project",
