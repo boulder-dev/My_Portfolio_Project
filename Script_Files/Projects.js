@@ -13,7 +13,7 @@ export let projects = [
   },
   {
     id: 2,
-    imgUrl: "../images/Landing-project-img.png",
+    imgUrl: "./images/Landing-project-img.png",
     typeText: "Landing Page",
     typeClassName: "landing-page",
     title: "Boulder_53 | Portfolio",
@@ -25,7 +25,7 @@ export let projects = [
   },
   {
     id: 3,
-    imgUrl: "../images/kaspar-img.png",
+    imgUrl: "./images/kaspar-img.png",
     typeText: "Website",
     typeClassName: "website",
     title: "Kaspar Project",
@@ -37,7 +37,7 @@ export let projects = [
   },
   {
     id: 4,
-    imgUrl: "../images/Sign-in-img.png",
+    imgUrl: "./images/Sign-in-img.png",
     typeText: "UI Clone",
     typeClassName: "ui-clone",
     title: "Sign In Page",
@@ -49,7 +49,7 @@ export let projects = [
   },
   {
     id: 5,
-    imgUrl: "../images/boulder-img.png",
+    imgUrl: "./images/boulder-img.png",
     typeText: "Website",
     typeClassName: "website",
     title: "Boulder_53 Project",
@@ -61,7 +61,7 @@ export let projects = [
   },
   {
     id: 6,
-    imgUrl: "../images/Zanith-img.png",
+    imgUrl: "./images/Zanith-img.png",
     typeText: "Website",
     typeClassName: "website",
     title: "Zanith Project",
@@ -73,7 +73,7 @@ export let projects = [
   },
   {
     id: 7,
-    imgUrl: "../images/boulder-plate-img.png",
+    imgUrl: "./images/boulder-plate-img.png",
     typeText: "Platform",
     typeClassName: "platform",
     title: "Boulder Platform Project",
@@ -85,7 +85,7 @@ export let projects = [
   },
   {
     id: 8,
-    imgUrl: "../images/High-to-do-list-img.png",
+    imgUrl: "./images/High-to-do-list-img.png",
     typeText: "UI Clone",
     typeClassName: "ui-clone",
     title: "High To-Do-List Project",
@@ -97,7 +97,7 @@ export let projects = [
   },
   {
     id: 9,
-    imgUrl: "../images/to-do-list-img.png",
+    imgUrl: "./images/to-do-list-img.png",
     typeText: "UI Clone",
     typeClassName: "ui-clone",
     title: "To-Do-List Project",
@@ -109,7 +109,7 @@ export let projects = [
   },
   {
     id: 10,
-    imgUrl: "../images/youtube-img.png",
+    imgUrl: "./images/youtube-img.png",
     typeText: "UI Clone",
     typeClassName: "ui-clone",
     title: "YouTube Clone Project",
@@ -121,7 +121,7 @@ export let projects = [
   },
   {
     id: 11,
-    imgUrl: "../images/al-khudairi-decor-img.png",
+    imgUrl: "./images/al-khudairi-decor-img.png",
     typeText: "Website",
     typeClassName: "website",
     title: "Al-Khudairi Decor Project",
@@ -133,7 +133,7 @@ export let projects = [
   },
   {
     id: 12,
-    imgUrl: "../images/simple-sign-up-img.png",
+    imgUrl: "./images/simple-sign-up-img.png",
     typeText: "UI Clone",
     typeClassName: "ui-clone",
     title: "Simple Sign-Up Project",
@@ -145,7 +145,7 @@ export let projects = [
   },
   {
     id: 13,
-    imgUrl: "../images/Template_Six.png",
+    imgUrl: "./images/Template_Six.png",
     typeText: "Website",
     typeClassName: "website",
     title: "Special Website Project",
@@ -157,7 +157,7 @@ export let projects = [
   },
   {
     id: 14,
-    imgUrl: "../images/Simple_Task_Manager_img.png",
+    imgUrl: "./images/Simple_Task_Manager_img.png",
     typeText: "Web Application",
     typeClassName: "app",
     title: "Cat Reloaded - Task Management App",
