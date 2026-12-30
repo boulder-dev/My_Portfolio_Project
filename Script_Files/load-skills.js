@@ -11,6 +11,7 @@ window.addEventListener("scroll", () => {
     }
   }
 });
+/*
 history.scrollRestoration = "manual";
 window.addEventListener("scroll", () => {
   localStorage.setItem("position", window.scrollY);
@@ -24,3 +25,30 @@ window.addEventListener("load", () => {
     }, 1000);
   }
 });
+*/
+
+history.scrollRestoration = "manual";
+
+let scrollTimer;
+
+window.addEventListener("scroll", () => {
+  clearTimeout(scrollTimer);
+
+  scrollTimer = setTimeout(() => {
+    localStorage.setItem("position", window.scrollY);
+  }, 100);
+});
+
+window.addEventListener("load", () => {
+  const savedPosition = localStorage.getItem("position");
+
+  if (savedPosition !== null) {
+    setTimeout(() => {
+      window.scrollTo({
+        top: Number(savedPosition),
+        behavior: "instant",
+      });
+    }, 2000);
+  }
+});
+
