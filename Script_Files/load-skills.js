@@ -46,7 +46,7 @@ window.addEventListener("load", () => {
     setTimeout(() => {
       window.scrollTo({
         top: Number(savedPosition),
-        behavior: "instant",
+        behavior: "smooth",
       });
     }, 2000);
   }
